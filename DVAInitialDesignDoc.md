@@ -1,11 +1,15 @@
 # DVA: Design Document
 
-**Version:** 0.17.1\
+**Version:** 0.17.2\
 **Status:** Provisional. Working design model, not an implementation specification.\
-**Previous version:** 0.17.0\
+**Previous version:** 0.17.1\
 **Motto:** Evidence over speculation.
 
 [Design references](#39-design-references)
+
+## Version 0.17.2: Change Summary
+
+Record Engelbart and Clief Notes as research references in section 39; no implementation changes.
 
 ## Version 0.17.1: Change Summary
 
@@ -1469,6 +1473,10 @@ Maintain one current DVA test record describing the most recent test run: [DVA T
 These gates apply to the initial vertical slice and later changes. They are intended to prevent the project from accumulating features on top of an unverified foundation.
 
 ## 39. Design References
+
+**Intelligence augmentation:** [Douglas Engelbart, Augmenting Human Intellect: A Conceptual Framework (1962)](https://www.dougengelbart.org/content/view/138/) — Sections II-A, II-C-5 and IV provide foundational research for an integrated, human-directed working environment, flexible representations, iterative exploration and incremental improvements. Evaluate DVA's linked views, editable documents and reversible interactions by whether they improve understanding and reduce the effort of restructuring work. This is prior art, not an additional implementation requirement.
+
+**Contemporary workflow research:** [Clief Notes](https://www.skool.com/cliefnotes/about) — public description of file-based AI workflows, reusable prompts and durable working structures. Investigate concrete examples for portable, human-readable workspace content without treating folders as the only interaction model. Lessons and effectiveness claims remain unverified.
 
 Use these references to identify a pattern worth trying and a workflow that can show whether it fits DVA.
 
