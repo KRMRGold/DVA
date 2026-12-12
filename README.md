@@ -2,6 +2,23 @@
 
 DVA is a panel-first, modular desktop workspace. This repository contains its current design, implementation, and verification records.
 
+A workspace for arranging and developing ideas across flexible panels instead of imposing a single document layout.
+
+**Status:** Desktop prototype; native desktop acceptance remains pending in the test record.
+
+## Core mechanics
+
+- Move and resize panels within a workspace.
+- Undo and redo layout changes; reopen saved work.
+- Work with structured workspace data and native filesystem persistence.
+
+## Try it
+
+From `app/`, run `npm ci` and `npm run dev` to explore the browser frontend.
+
+**Development:** Human-directed design and AI-assisted implementation using Tauri 2, Rust, React, TypeScript and Vite. See the verification record for tested behavior and remaining desktop checks.
+
+
 ## Canonical documents
 
 - [DVA Initial Design](DVAInitialDesignDoc.md) — the single current design document. Its current SemVer is recorded inside the file.
