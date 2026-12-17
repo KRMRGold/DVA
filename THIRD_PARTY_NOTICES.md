@@ -4,6 +4,12 @@ These notices do not change the project’s own license or grant rights beyond u
 
 This covers npm packages only. The Rust/Tauri dependency tree in app/src-tauri/Cargo.lock, platform webview/runtime terms and packaged executable are unresolved. Do not treat this as an installer notice complete for release.
 
+## Distribution review under GPL-3.0-or-later
+
+DVA's own license is [GPL-3.0-or-later](LICENSE). The npm inventory below declares MIT, ISC and Apache-2.0 OR MIT terms; retain the upstream license and copyright notices. This is not a new complete dependency or artifact audit.
+
+Before distributing an executable, installer or browser build, verify the actual artifact's full dependency and runtime inventory, applicable redistribution terms and GPL compatibility (including any system library exclusions). Preserve required license texts and notices, provide the Corresponding Source for the exact build as required by GPLv3 section 6, and check that bundled components or installer conditions do not impose prohibited further restrictions. Record the evidence for the exact artifact before release; neither this npm inventory nor a passing build establishes release compliance.
+
 ## Package inventory
 
 | Package (release) | Declared license | Evidence |

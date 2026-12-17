@@ -4,6 +4,7 @@ version = "0.2.0"
 description = "DVA writing workspace"
 authors = ["DVA contributors"]
 edition = "2024"
+license = "GPL-3.0-or-later"
 
 [lib]
 name = "dva_workspace_lib"
